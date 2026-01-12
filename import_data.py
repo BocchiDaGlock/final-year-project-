@@ -74,7 +74,7 @@ def import_products_from_csv(conn, file_path):
                 count += 1
         
         conn.commit()
-        print(f"✅ Success! {count} products imported.")
+        print(f" Success! {count} products imported.")
     except FileNotFoundError:
         print(" Error: 'products.csv' file not found. Make sure it is in the same folder.")
 
@@ -85,4 +85,5 @@ if __name__ == "__main__":
     
     import_products_from_csv(connection, 'products.csv')
     
+
     connection.close()
