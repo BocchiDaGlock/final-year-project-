@@ -1,0 +1,6 @@
+sku,name,category,unit_price,holding_cost_annual,lead_time_days
+LP100,Laptop Pro X1,Electronics,1200.00,50.00,10
+WM200,Wireless Mouse,Accessories,25.50,2.00,3
+MN300,4k Monitor 27inch,Electronics,350.00,20.00,7
+KB400,Mechanical Keyboard,Accessories,85.00,5.00,5
+HP500,Noise Cancelling Headphones,Electronics,150.00,10.00,6
